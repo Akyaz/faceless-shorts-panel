@@ -21,6 +21,8 @@ export const PLAN = [
   { time: "13:30", slot: "13:30", file: WORKFLOWS.short, mode: "matchday", days: [0, 2, 3, 4, 5, 6] },
   { time: "15:00", slot: "15:00", file: WORKFLOWS.short, mode: "fact" },
   { time: "17:00", slot: "17:00", file: WORKFLOWS.short, mode: "culture" },
+  // Hafta içi 18:45: borsa gün sonu özeti (29 Kasım 2026)
+  { time: "18:45", slot: "18:45", file: WORKFLOWS.short, mode: "borsa", days: [1, 2, 3, 4, 5] },
   { time: "19:00", slot: "19:00", file: WORKFLOWS.short, mode: "sportstory" },
   // 20:00: günlük uzun tarih videosu geri geldi (17 Kasım 2026)
   { time: "20:00", slot: "20:00", file: LONGFORM_WORKFLOW, mode: "longform" },

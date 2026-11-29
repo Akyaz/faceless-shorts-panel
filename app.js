@@ -21,6 +21,7 @@ const MODES = {
   horoscope3: "Burç: Yay-Balık",
   sportstory: "Spor haberi",
   borsa: "Borsa özeti",
+  borsahafta: "Haftalık borsa özeti",
   scheduled: "Önceden hazırlanmış video",
   custom: "Özel metin",
   weekly: "Haftalık derleme",

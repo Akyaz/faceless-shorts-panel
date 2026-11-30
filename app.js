@@ -22,6 +22,7 @@ const MODES = {
   sportstory: "Spor haberi",
   borsa: "Borsa özeti",
   borsahafta: "Haftalık borsa özeti",
+  borsasabah: "Borsa açılmadan",
   scheduled: "Önceden hazırlanmış video",
   custom: "Özel metin",
   weekly: "Haftalık derleme",
@@ -289,7 +290,7 @@ function renderPlan(feed, runs, scheduledFiles) {
     if (pending) [state, label] = ["bad", "üretildi, yüklenemedi"];
     else if (done) [state, label] = ["ok", `çıktı · ${when(done.time)}`];
     else if (files.has(`${stem}.skip`)) [state, label] = ["off", "bugün iptal"];
-    else if (empty) [state, label] = ["off", item.mode === "matchday" ? "bugün maç yok" : item.mode === "borsa" ? "bugün seans yok" : "video çıkmadı"];
+    else if (empty) [state, label] = ["off", item.mode === "matchday" ? "bugün maç yok" : (item.mode === "borsa" || item.mode === "borsasabah") ? "bugün seans yok" : "video çıkmadı"];
     else if (entries.length) [state, label] = ["bad", "başarısız"];
     else if (minutes < hour * 60 + minute) [state, label] = ["wait", "bekliyor"];
     else if (busy) [state, label] = ["busy", "üretiliyor olabilir"];

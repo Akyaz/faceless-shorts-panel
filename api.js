@@ -12,9 +12,9 @@ const SCHEDULED_DIR = "scripts/scheduled";
 // Günlük plan: pipeline/slots.py'deki saatlerle aynı olmalı. slot, iş akışının "slot" girdisine giden saat adıdır.
 // days: yalnızca bu günlerde (0 pazar, 1 pazartesi ... 6 cumartesi); yoksa her gün
 export const PLAN = [
-  { time: "08:00", slot: "pazartesi 08:00", file: WORKFLOWS.short, mode: "horoscope1", days: [1] },
-  { time: "08:30", slot: "pazartesi 08:30", file: WORKFLOWS.short, mode: "horoscope2", days: [1] },
-  { time: "09:00", slot: "pazartesi 09:00", file: WORKFLOWS.short, mode: "horoscope3", days: [1] },
+  { time: "08:00", slot: "pazar 08:00", file: WORKFLOWS.short, mode: "horoscope1", days: [0] },
+  { time: "08:30", slot: "pazar 08:30", file: WORKFLOWS.short, mode: "horoscope2", days: [0] },
+  { time: "09:00", slot: "pazar 09:00", file: WORKFLOWS.short, mode: "horoscope3", days: [0] },
   // Hafta içi 09:20: borsa açılmadan (30 Kasım 2026)
   { time: "09:20", slot: "09:20", file: WORKFLOWS.short, mode: "borsasabah", days: [1, 2, 3, 4, 5] },
   { time: "10:00", slot: "10:00", file: WORKFLOWS.short, mode: "platform" },

@@ -24,6 +24,7 @@ const MODES = {
   borsahafta: "Haftalık borsa özeti",
   borsasabah: "Borsa açılmadan",
   otomotiv: "Otomotiv pazarı",
+  emlak: "Konut piyasası",
   scheduled: "Önceden hazırlanmış video",
   custom: "Özel metin",
   weekly: "Haftalık derleme",
